@@ -95,6 +95,12 @@ related_formalizations:
       Earlier Lean proof (2026-12-07) of Erdos603.erdos_603, checked against formal-conjectures
       with type_of% (ErdosLean/Erdos603.lean, ErdosLean/Check603.lean). Found after our proof
       was developed; no code is shared.
+  - id: "https://github.com/lefttosolve2/open-math-agents/blob/3d995e691964988445a99c746d755d187cfb1cce/proofs/Erdos603.erdos_603.lean"
+    relationship: "independent"
+    note: >-
+      Earlier Lean proof (present by 2026-12-10) of Erdos603.erdos_603
+      (proofs/Erdos603.erdos_603.lean in lefttosolve2/open-math-agents). Found after our proof was
+      developed; no code is shared.
 
 status:
   scope: >-

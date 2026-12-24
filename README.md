@@ -38,6 +38,8 @@ this result in Lean. No code is shared.
 - [Frostbyrne/erdos-lean](https://github.com/Frostbyrne/erdos-lean) (2026-12-07):
   `Erdos603.erdos_603`, checked against formal-conjectures with `type_of%`
   (`ErdosLean/Erdos603.lean`, `ErdosLean/Check603.lean`).
+- [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents/blob/3d995e691964988445a99c746d755d187cfb1cce/proofs/Erdos603.erdos_603.lean)
+  (by 2026-12-10): `Erdos603.erdos_603` (`proofs/Erdos603.erdos_603.lean`).
 
 Dates are the first public commit of the relevant proof.
 
