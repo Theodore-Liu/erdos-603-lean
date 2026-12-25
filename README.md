@@ -43,6 +43,9 @@ this result in Lean. No code is shared.
 
 Dates are the first public commit of the relevant proof.
 
+Later Lean work: [TWildberger/erdos-96-convex-and-erdos-designs](https://github.com/TWildberger/erdos-96-convex-and-erdos-designs/tree/d11547acf61864d41874782ecf1b0348f5dc721b)
+(first commit 2026-12-23) also proves `Erdos603.erdos_603` (Palomar `PALOMAR-2026-12-24-000203`).
+
 | formal-conjectures declaration | proof here |
 |---|---|
 | `Erdos603.erdos_603` | `Erdos603Proof.erdos_603'` (`Erdos603Lean/Basic.lean`) |
@@ -88,10 +91,10 @@ See `VERIFICATION.md`.
 
 All Lean code in this repository was written by Claude Opus 5.5 agents in Claude Code. A
 deterministic gate (compile, forbidden-token scan, `#print axioms`, statement match against
-formal-conjectures) accepted each file; no model judged its own output. Agreement of
-the statements with formal-conjectures was checked mechanically; Jingze Liu reviewed the proof
-repository and the verification results but did not audit the statements line by line by hand,
-and is responsible for this repository. Details are in `formalization.yaml`.
+formal-conjectures) accepted each file; no model judged its own output. No human reviewed the proof
+or audited the statement by hand; agreement of the statement with formal-conjectures was checked
+mechanically. Jingze Liu chose to submit and is responsible for this repository. Details are in
+`formalization.yaml`.
 
 ## Licence
 
